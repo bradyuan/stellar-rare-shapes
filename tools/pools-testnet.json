@@ -1,0 +1,249 @@
+{
+ "network": "testnet",
+ "read_all": true,
+ "pools_read": 8450,
+ "same_code": 18,
+ "distinct_issuer_pairs": 18,
+ "random_key_control_differs": 0.07925,
+ "order_differs": 17,
+ "hits": [
+  {
+   "pool": "f23050999d335b6cd0a96b5426993ec4ec77c48f4cbf5be86ae53d8db9c6379b",
+   "reserves": [
+    {
+     "asset": "XDRC:GCXBPXZS5D64ZESOFE55PGCN3N5XL7SQOVMOMA3XWUGFNGQNGDIEFYIR",
+     "amount": "0.0000000"
+    },
+    {
+     "asset": "XDRC:GC452LVCGSD2YIDANMWIELWXPIJNG42QLUJ3TZ5K36CGTUSEGS5BLZI2",
+     "amount": "0.0000000"
+    }
+   ],
+   "trustlines": "1"
+  },
+  {
+   "pool": "f21c7468fa092bb33a30e176d657c52026c651acd9ad82eee9c1b49118ad0b1e",
+   "reserves": [
+    {
+     "asset": "LCK:GDXIEX2ASJJNSQ454PDOZICQZM6YSWXKH7VHFPJFSSTXY547BN6LD4KB",
+     "amount": "0.0000000"
+    },
+    {
+     "asset": "LCK:GD4U4D4EI5FDRDTFDW32BW2FBQ5KUO5OS7NCYLRRJQPRS3KTYZQY7PHB",
+     "amount": "0.0000000"
+    }
+   ],
+   "trustlines": "1"
+  },
+  {
+   "pool": "ec00ddf36dfee505742f0907382c6c38414f2d9a8d4ef6300a0d4f2f8abfbd55",
+   "reserves": [
+    {
+     "asset": "KIT:GBILX7RBZXIQQZOSL7ZUQVN2IOTUN3WA7S3SISIP5AQVB7XAG7F54O64",
+     "amount": "100.0000000"
+    },
+    {
+     "asset": "KIT:GB6E2JVD47VCIC22OVRJH42DBFYE6TBS7HIS3A5IQEFHYK7ZPYL2OKKZ",
+     "amount": "100.0000000"
+    }
+   ],
+   "trustlines": "1"
+  },
+  {
+   "pool": "eb62f293197be8203aa0aff8d6fa811bfd3f8adea7acffa88314696f313885b5",
+   "reserves": [
+    {
+     "asset": "LCK:GAGNBPZDOOXHZZOGXRUY2VTSPBL7JU4GESYB26NZNPJQFEQLVUTK33SY",
+     "amount": "0.0000000"
+    },
+    {
+     "asset": "LCK:GA3XEFMZWAQ4ACTIVURGI7TDXVMR3HTD7PRUMIDIOXZMHPNSAZ7RMEWU",
+     "amount": "0.0000000"
+    }
+   ],
+   "trustlines": "1"
+  },
+  {
+   "pool": "e2a2cda324a8684b8fb383ea52be98beea44de33d8ffbbdca62a91e22f6e88f6",
+   "reserves": [
+    {
+     "asset": "USD:GCA2JY7HO5YGGAFU3V2EDQ2F4IJDLPIHFNMFGUEEAN47FANBYQO7B3DB",
+     "amount": "0.0000000"
+    },
+    {
+     "asset": "USD:GC6KGRHL4CVPP4M2EWJR2N7EBRIXQAMZLHNI3T7XHNYKGJ5VRY7J4MT6",
+     "amount": "0.0000000"
+    }
+   ],
+   "trustlines": "1"
+  },
+  {
+   "pool": "dd709f027ac94240b532a96cc0d857366b2e6d5cba4cdf016ebdb1b716881550",
+   "reserves": [
+    {
+     "asset": "LPO:GBZDVJTLAUBPFAIL3XJINF23VBOTYR7OXBXPOPLZPOAZQRPHXDUFNFP5",
+     "amount": "0.0000000"
+    },
+    {
+     "asset": "LPO:GB5F7HE63G2S3KQABB27FCHUSCVBT4QAPV34B7JNMDQLBEYYUL64362Y",
+     "amount": "0.0000000"
+    }
+   ],
+   "trustlines": "1"
+  },
+  {
+   "pool": "d5ccad0a0acb8535b948320fc18ee2edd8b02f00b0191f13d013738beb0f9f9c",
+   "reserves": [
+    {
+     "asset": "PAIR:GCQL3WMMHHPZWZSMB5HRZ35GOIOE6E6Z7NLNCIQUBXJKC5ZMBNTMME3R",
+     "amount": "100.0000000"
+    },
+    {
+     "asset": "PAIR:GC5MVX4NSFNKQ636JEH7U6NDORXGS2IED6KQCRAKTLA24L3HBLGH2Z3I",
+     "amount": "200.0000000"
+    }
+   ],
+   "trustlines": "1"
+  },
+  {
+   "pool": "c2a730127d006897b021d6fcb279da68b4f65f9b6a408c74eb2cdd85ea862d5e",
+   "reserves": [
+    {
+     "asset": "USD:GDRQL6EF772CANMYX55HXMU463OLAX46ZRCPCWS4KVL66ZS4BYA7OYDL",
+     "amount": "0.0000000"
+    },
+    {
+     "asset": "USD:GD32JQHFWLIROCNQ564GLCB2M7T4GMQAP5UKHMVT64OQISWL2LHYK2HO",
+     "amount": "0.0000000"
+    }
+   ],
+   "trustlines": "1"
+  },
+  {
+   "pool": "aeacb9a44f1b57c5f62fa06ce8a50fe39315cdbb60183f4b62087a3223513e07",
+   "reserves": [
+    {
+     "asset": "LCK:GCGJBKDN2HMSDDTEVLJ36FN4UQ37H7QZP4OYAHVCT4GUT5SKSFAHFWKV",
+     "amount": "0.0000000"
+    },
+    {
+     "asset": "LCK:GC66SWVISWSVJYYBH3OBZK2X4UOSIUBK2UZIPWVIVYO6LFCEZTODJQV3",
+     "amount": "0.0000000"
+    }
+   ],
+   "trustlines": "1"
+  },
+  {
+   "pool": "ac856abbb959399d717722d4ddcd80fc3abdd000d98e461a0bd7c72ea8c3b9db",
+   "reserves": [
+    {
+     "asset": "LPO:GCJUNSBDNMEB4DLRSFDAZIYNJB4HHSY4M36LBJSH4JKPF5QNF235TQUV",
+     "amount": "0.0000000"
+    },
+    {
+     "asset": "LPO:GC63QD3RN7LKSJX2RRBWYLVEBI3W2IEVIKM3QU6ZVLGAYBXSKTQAIO7H",
+     "amount": "0.0000000"
+    }
+   ],
+   "trustlines": "1"
+  },
+  {
+   "pool": "89ed651b79bf5c26ac22582cf1e7c48630070fb62823a99789dd43241f3a0f7d",
+   "reserves": [
+    {
+     "asset": "KIT:GCXBDKIRREZKLX5NQ46ROPKUCELDXTR4HI7S5GGOMXUVC4BLBR7CSBQN",
+     "amount": "100.0000000"
+    },
+    {
+     "asset": "KIT:GC4DWORYS7CRJSIXHREEEUOLAD4TSD44H3WIB5I7765IKAEAX3YYGA27",
+     "amount": "100.0000000"
+    }
+   ],
+   "trustlines": "1"
+  },
+  {
+   "pool": "7894fd7974ba76eed8c1f6400acb007edfebebdf71193f89c519fbcdcd3c2640",
+   "reserves": [
+    {
+     "asset": "KIT:GBYF3VN4T4XC3HGDPPN4VSWY5QULTUER64EJEQE5HQZSOIC5KD2JSHAE",
+     "amount": "100.0000000"
+    },
+    {
+     "asset": "KIT:GB634HXPJAN6YKBIX6ZEKJKNU426EV52BTPLAEMLVGNU37YIFLIZXHGT",
+     "amount": "100.0000000"
+    }
+   ],
+   "trustlines": "1"
+  },
+  {
+   "pool": "7188b01c6e68948cf613b2c5673297da301fe4e10bb4200c3b7036cfec97ec3b",
+   "reserves": [
+    {
+     "asset": "USD:GDFQAKXTV4LNUGTDGBKT3HYLH4DMCD7DN37UUZVIOXFUFUKX6QOQTN2L",
+     "amount": "0.0000000"
+    },
+    {
+     "asset": "USD:GD4FTD777O2B42LLLGRDEOBTFGDIXQ75FKXHDN3ZLM5SHZU57CINQCG3",
+     "amount": "0.0000000"
+    }
+   ],
+   "trustlines": "1"
+  },
+  {
+   "pool": "58d28660a44ed6b79c9b4b010d193d774c27902c8dcc795e965eebf6f1c25101",
+   "reserves": [
+    {
+     "asset": "LCK:GDT2SE4MGQ2VF45G3MJGYB35P75PNE34YVPGSJOYEY2LBPBM6TPMFE63",
+     "amount": "0.0000000"
+    },
+    {
+     "asset": "LCK:GD34MVFTWX7E5WE676OO2BQJA7PA43ZWLVCWPB7YLX7MAKKHVPK4DN7Q",
+     "amount": "0.0000000"
+    }
+   ],
+   "trustlines": "1"
+  },
+  {
+   "pool": "522198bb6a9dc20be189f777763473563b032044e6dd6899ea93f09d28c79471",
+   "reserves": [
+    {
+     "asset": "POOL:GDZUUXVBKFJY74HXC6JG65RGMTMH2G7CUFY3XORFTTY7BQDQPRSQSGVZ",
+     "amount": "0.0000000"
+    },
+    {
+     "asset": "POOL:GD3LHAQSHMLC6BIUTMOJXXAYOJENOKGILSSTURRQY3QOM2H3DPFXJPNI",
+     "amount": "0.0000000"
+    }
+   ],
+   "trustlines": "1"
+  },
+  {
+   "pool": "5058617dfa5ec1dabfadb9e960d4b3c73e68b55058c88166064f6e6af4843ac2",
+   "reserves": [
+    {
+     "asset": "LCK:GBJLOIIY4ENB4MT5KI4IEWYGSNGDN76GEFPOHRDX7QMJJHRWC6MFPIFR",
+     "amount": "0.0000000"
+    },
+    {
+     "asset": "LCK:GB7MM2JYX4PCOC7GKJA4EY47Y2VZD6MQ6KRXZ52XEMOTSNZHATWINSCI",
+     "amount": "0.0000000"
+    }
+   ],
+   "trustlines": "1"
+  },
+  {
+   "pool": "3923cd1db642f1dd75797dd3fb79112ab5704767d7dc084ced8cf2938f186daf",
+   "reserves": [
+    {
+     "asset": "LPO:GAVUNFI2Z3HWJRIFJ4VVUVZOY4SBV6QPWG6PQO4SYPWKAXPFF467RMZY",
+     "amount": "0.0000000"
+    },
+    {
+     "asset": "LPO:GA3WRUVVM6SEAX74PYYCS6W3EPAPXJIPLEMANI27WSIFZ3U6CRI5RPSN",
+     "amount": "0.0000000"
+    }
+   ],
+   "trustlines": "1"
+  }
+ ]
+}

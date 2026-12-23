@@ -1,0 +1,68 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Stellar rare-shape corpus manifest (draft)",
+ "type": "array",
+ "items": {
+  "type": "object",
+  "required": [
+   "id",
+   "cap",
+   "protocol_version",
+   "source",
+   "synthetic",
+   "xdr_type",
+   "xdr",
+   "expected",
+   "sightings"
+  ],
+  "additionalProperties": false,
+  "properties": {
+   "id": {
+    "type": "string",
+    "pattern": "^[a-z0-9-]+$"
+   },
+   "cap": {
+    "type": "integer",
+    "description": "CAP that introduced the shape"
+   },
+   "protocol_version": {
+    "type": [
+     "integer",
+     "null"
+    ],
+    "description": "protocol of the source ledger; null when synthetic"
+   },
+   "source": {
+    "type": "object",
+    "description": "network, transaction hash and ledger, or how a synthetic entry was built"
+   },
+   "synthetic": {
+    "type": "boolean"
+   },
+   "xdr_type": {
+    "enum": [
+     "TransactionEnvelope",
+     "TransactionResult",
+     "TransactionMeta",
+     "LedgerCloseMeta",
+     "LedgerEntry",
+     "ScVal"
+    ]
+   },
+   "xdr": {
+    "type": "string",
+    "contentEncoding": "base64"
+   },
+   "expected": {
+    "type": "object",
+    "description": "decoded values every SDK must agree on"
+   },
+   "sightings": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   }
+  }
+ }
+}

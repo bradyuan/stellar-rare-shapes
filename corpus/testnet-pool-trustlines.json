@@ -1,0 +1,290 @@
+[
+ {
+  "id": "cap38-pool-trustline-issuer-order-f2305099",
+  "cap": 38,
+  "protocol_version": 30,
+  "source": {
+   "network": "testnet",
+   "tx": "3bb1ba1f78d930e2d47924fc69246190a0f60dd81d24700e025ddb584fb358f1",
+   "ledger": 5709494,
+   "time": "2026-11-13T11:58:34Z"
+  },
+  "synthetic": false,
+  "xdr_type": "TransactionEnvelope",
+  "xdr": "AAAAAgAAAAAervN2paTGQEbkum5Fh9nBKl02ThM9QiL9qmBijWyG2QAAASwAVx6yAAAAAQAAAAEAAAAAAAAAAAAAAABq9vvfAAAAAAAAAAMAAAAAAAAABgAAAAFYRFJDAAAAAK4X3zLo/cySTik715hN23t1/lB1WOYDd7UMVpoNMNBCf/////////8AAAAAAAAABgAAAAFYRFJDAAAAALndLqI0h6wgYGssgi7XehLTc1BdE7nnqt+EadJENLoVf/////////8AAAAAAAAABgAAAAMAAAAAAAAAAVhEUkMAAAAArhffMuj9zJJOKTvXmE3be3X+UHVY5gN3tQxWmg0w0EIAAAABWERSQwAAAAC53S6iNIesIGBrLIIu13oS03NQXRO556rfhGnSRDS6FQAAAB5//////////wAAAAAAAAABjWyG2QAAAEBq24g37dAetuhBspXeo+tOv4V2fwZ9sQk2gp7dbGM2AtpNlHawcB83/lCJ1ouFn/MOBvTASvmmd9tV+QqaidEA",
+  "expected": {
+   "reserves": [
+    "XDRC:GCXBPXZS5D64ZESOFE55PGCN3N5XL7SQOVMOMA3XWUGFNGQNGDIEFYIR",
+    "XDRC:GC452LVCGSD2YIDANMWIELWXPIJNG42QLUJ3TZ5K36CGTUSEGS5BLZI2"
+   ],
+   "pool_id": "f23050999d335b6cd0a96b5426993ec4ec77c48f4cbf5be86ae53d8db9c6379b"
+  },
+  "sightings": [
+   "js-stellar-sdk#1766"
+  ]
+ },
+ {
+  "id": "cap38-pool-trustline-issuer-order-f21c7468",
+  "cap": 38,
+  "protocol_version": 30,
+  "source": {
+   "network": "testnet",
+   "tx": "cdd0923f15308385f32a124bfe6529ee28608b3912c8951752b9c6a6a7cb90df",
+   "ledger": 5727137,
+   "time": "2026-11-14T12:28:49Z"
+  },
+  "synthetic": false,
+  "xdr_type": "TransactionEnvelope",
+  "xdr": "AAAAAgAAAACArW2GJCBd0KJpkWfNMdgel+iLOPQ5ueMa7WWaMEsbewAAASwAV2OdAAAAAQAAAAEAAAAAAAAAAAAAAABq+FR2AAAAAAAAAAMAAAAAAAAABgAAAAFMQ0sAAAAAAO6CX0CSUtlDnePG7KBQyz2JWuo/6nK9JZSnfHefC3yxf/////////8AAAAAAAAABgAAAAFMQ0sAAAAAAPlOD4RHSjiOZR23oNtFDDqqO66X2iwuMUwfGW1TxmGPf/////////8AAAAAAAAABgAAAAMAAAAAAAAAAUxDSwAAAAAA7oJfQJJS2UOd48bsoFDLPYla6j/qcr0llKd8d58LfLEAAAABTENLAAAAAAD5Tg+ER0o4jmUdt6DbRQw6qjuul9osLjFMHxltU8ZhjwAAAB5//////////wAAAAAAAAABMEsbewAAAEAvQM6kRNCjXXiHAJRloxMABTe3UVuW79IWfknVM0o5mOw2Cemj+2+UQLm7lb1WujZibAVJUflU0Lsm3zVOcxkK",
+  "expected": {
+   "reserves": [
+    "LCK:GDXIEX2ASJJNSQ454PDOZICQZM6YSWXKH7VHFPJFSSTXY547BN6LD4KB",
+    "LCK:GD4U4D4EI5FDRDTFDW32BW2FBQ5KUO5OS7NCYLRRJQPRS3KTYZQY7PHB"
+   ],
+   "pool_id": "f21c7468fa092bb33a30e176d657c52026c651acd9ad82eee9c1b49118ad0b1e"
+  },
+  "sightings": [
+   "js-stellar-sdk#1766"
+  ]
+ },
+ {
+  "id": "cap38-pool-trustline-issuer-order-ec00ddf3",
+  "cap": 38,
+  "protocol_version": 30,
+  "source": {
+   "network": "testnet",
+   "tx": "a99862ab1a5e211226382735b156b3b95ac310ffe903c8eddebb291efb83e7da",
+   "ledger": 5718652,
+   "time": "2026-11-14T00:41:44Z"
+  },
+  "synthetic": false,
+  "xdr_type": "TransactionEnvelope",
+  "xdr": "AAAAAgAAAABGY7zLH/Z3w7SYzsHSFiNcPEIrNn8rahWiMDUfooxz0gAAB9AAV0J2AAAAAwAAAAEAAAAAAAAAAAAAAABq9668AAAAAAAAAAIAAAAAAAAABgAAAAMAAAAAAAAAAUtJVAAAAAAAULv+Ic3RCGXSX/NIVbpDp0buwPy3JEkP6CFQ/uA3y94AAAABS0lUAAAAAAB8TSaj5+okC1p1YpPzQwlwT0wy+dEtg6iBCnwr+X4XpwAAAB5//////////wAAAAAAAAAW7ADd823+5QV0LwkHOCxsOEFPLZqNTvYwCg1PL4q/vVUAAAAAO5rKAAAAAAA7msoAAAAAAQAAAAIAAAACAAAAAQAAAAAAAAABooxz0gAAAECFod+Wv97rX8X2UWyEXP7tE+4e0m469+HrDa1SiAJ/9hV8oL+yI5GMXxqEEFmAdKYAb8IorcbSuo9khJjxcUMA",
+  "expected": {
+   "reserves": [
+    "KIT:GBILX7RBZXIQQZOSL7ZUQVN2IOTUN3WA7S3SISIP5AQVB7XAG7F54O64",
+    "KIT:GB6E2JVD47VCIC22OVRJH42DBFYE6TBS7HIS3A5IQEFHYK7ZPYL2OKKZ"
+   ],
+   "pool_id": "ec00ddf36dfee505742f0907382c6c38414f2d9a8d4ef6300a0d4f2f8abfbd55"
+  },
+  "sightings": [
+   "js-stellar-sdk#1766"
+  ]
+ },
+ {
+  "id": "cap38-pool-trustline-issuer-order-eb62f293",
+  "cap": 38,
+  "protocol_version": 30,
+  "source": {
+   "network": "testnet",
+   "tx": "d93c7ce14e68ca04589174619328c69d0718b4a2fc042b9641dc33f59c5fc2ed",
+   "ledger": 5804259,
+   "time": "2026-11-18T23:35:35Z"
+  },
+  "synthetic": false,
+  "xdr_type": "TransactionEnvelope",
+  "xdr": "AAAAAgAAAAAX8n0I1/nDSrNtM5j8OmDZxJ3QPsU3OHjdB2f2cM1aogAAASwAWJDfAAAAAQAAAAEAAAAAAAAAAAAAAABq/ja7AAAAAAAAAAMAAAAAAAAABgAAAAFMQ0sAAAAAADdyFZmwIcAKaK0iZH5jvVkdnmP740YgaHXyw72yBn8Wf/////////8AAAAAAAAABgAAAAFMQ0sAAAAAAAzQvyNzrnzlxrxpjVZyeFf004YksB15uWvTApILrSatf/////////8AAAAAAAAABgAAAAMAAAAAAAAAAUxDSwAAAAAADNC/I3OufOXGvGmNVnJ4V/TThiSwHXm5a9MCkgutJq0AAAABTENLAAAAAAA3chWZsCHACmitImR+Y71ZHZ5j++NGIGh18sO9sgZ/FgAAAB5//////////wAAAAAAAAABcM1aogAAAEBdgd75l31C5YZV6FiG862fu1YpmIGKLGv+6qiloFFDrMXTw12tE3O/ID1K+bC5KbTX313Y+wbGBSTI1md/+QQB",
+  "expected": {
+   "reserves": [
+    "LCK:GAGNBPZDOOXHZZOGXRUY2VTSPBL7JU4GESYB26NZNPJQFEQLVUTK33SY",
+    "LCK:GA3XEFMZWAQ4ACTIVURGI7TDXVMR3HTD7PRUMIDIOXZMHPNSAZ7RMEWU"
+   ],
+   "pool_id": "eb62f293197be8203aa0aff8d6fa811bfd3f8adea7acffa88314696f313885b5"
+  },
+  "sightings": [
+   "js-stellar-sdk#1766"
+  ]
+ },
+ {
+  "id": "cap38-pool-trustline-issuer-order-e2a2cda3",
+  "cap": 38,
+  "protocol_version": 29,
+  "source": {
+   "network": "testnet",
+   "tx": "2c28ee72f6d53476578af0f3cdac61eee2cb5805d9a14abdb77bf1f26dbf67e1",
+   "ledger": 5521438,
+   "time": "2026-11-02T14:47:10Z"
+  },
+  "synthetic": false,
+  "xdr_type": "TransactionEnvelope",
+  "xdr": "AAAAAgAAAADiI6f4MLb+ZngGoE6nJJE8TuPg7W8xc2utm9V5JwThSgAAASwAVEAdAAAAAQAAAAAAAAAAAAAAAwAAAAAAAAAGAAAAAVVTRAAAAAAAgaTj53dwYwC03XRBw0XiEjW9BytYU1CEA3nygaHEHfB//////////wAAAAAAAAAGAAAAAVVTRAAAAAAAvKNE6+Cq9/GaJZMdN+QMUXgBmVnajc/3O3CjJ7WOPp5//////////wAAAAAAAAAGAAAAAwAAAAAAAAABVVNEAAAAAACBpOPnd3BjALTddEHDReISNb0HK1hTUIQDefKBocQd8AAAAAFVU0QAAAAAALyjROvgqvfxmiWTHTfkDFF4AZlZ2o3P9ztwoye1jj6eAAAAHn//////////AAAAAAAAAAEnBOFKAAAAQGNfg7/AxZticCdCQ8L4/0HCoKjJsd60JM7JgG1BC1eCtv04zWbUn3tRuN1PphdKVoEsA+28Xj6klxqpnpXcfgI=",
+  "expected": {
+   "reserves": [
+    "USD:GCA2JY7HO5YGGAFU3V2EDQ2F4IJDLPIHFNMFGUEEAN47FANBYQO7B3DB",
+    "USD:GC6KGRHL4CVPP4M2EWJR2N7EBRIXQAMZLHNI3T7XHNYKGJ5VRY7J4MT6"
+   ],
+   "pool_id": "e2a2cda324a8684b8fb383ea52be98beea44de33d8ffbbdca62a91e22f6e88f6"
+  },
+  "sightings": [
+   "js-stellar-sdk#1766"
+  ]
+ },
+ {
+  "id": "cap38-pool-trustline-issuer-order-dd709f02",
+  "cap": 38,
+  "protocol_version": 30,
+  "source": {
+   "network": "testnet",
+   "tx": "d765c2492db224c54c0b72ccff21c69d78f1dd1faa503e8661233b64b509190c",
+   "ledger": 5708628,
+   "time": "2026-11-13T10:46:24Z"
+  },
+  "synthetic": false,
+  "xdr_type": "TransactionEnvelope",
+  "xdr": "AAAAAgAAAADrdVEZm0xrQ6oivgrBNPGoG4VQjQLa4wH8/y2tVhO19wAAAlgAVxtTAAAAAQAAAAEAAAAAAAAAAAAAAABq9uupAAAAAAAAAAYAAAAAAAAAAAAAAAByOqZrBQLygQvd0oaXW6hdPEfuuG73PXl7gZhF57joVgAAAAABMS0AAAAAAAAAAAAAAAAAel+cntm1LaoACHXyiPSQqhnyAH13wP0tYOCwkxii/c0AAAAAATEtAAAAAAAAAAAAAAAAAKkH2jZLB1acgrg+vwlpGPwCP7IC4r66DM8sSJrHig2QAAAAAAX14QAAAAABAAAAAKkH2jZLB1acgrg+vwlpGPwCP7IC4r66DM8sSJrHig2QAAAABgAAAAFMUE8AAAAAAHI6pmsFAvKBC93ShpdbqF08R+64bvc9eXuBmEXnuOhWf/////////8AAAABAAAAAKkH2jZLB1acgrg+vwlpGPwCP7IC4r66DM8sSJrHig2QAAAABgAAAAFMUE8AAAAAAHpfnJ7ZtS2qAAh18oj0kKoZ8gB9d8D9LWDgsJMYov3Nf/////////8AAAABAAAAAKkH2jZLB1acgrg+vwlpGPwCP7IC4r66DM8sSJrHig2QAAAABgAAAAMAAAAAAAAAAUxQTwAAAAAAcjqmawUC8oEL3dKGl1uoXTxH7rhu9z15e4GYRee46FYAAAABTFBPAAAAAAB6X5ye2bUtqgAIdfKI9JCqGfIAfXfA/S1g4LCTGKL9zQAAAB5//////////wAAAAAAAAACVhO19wAAAECajaVRQ9JGTz7itswOnVodk7r45sU3CeOuQ6klFx+G+KZpiw43vXBGV0bfxe1xKD3Vxi+tFf7Kq8QEEWkzxfcOx4oNkAAAAEDewdr6WJxLDuHVEB1xyVPRrI30v9WAiZOkC9S7FJfFqEWiojxT1+qoqvbasJWX6eDY2VjXS+9ZYmrk5OEQ9joG",
+  "expected": {
+   "reserves": [
+    "LPO:GBZDVJTLAUBPFAIL3XJINF23VBOTYR7OXBXPOPLZPOAZQRPHXDUFNFP5",
+    "LPO:GB5F7HE63G2S3KQABB27FCHUSCVBT4QAPV34B7JNMDQLBEYYUL64362Y"
+   ],
+   "pool_id": "dd709f027ac94240b532a96cc0d857366b2e6d5cba4cdf016ebdb1b716881550"
+  },
+  "sightings": [
+   "js-stellar-sdk#1766"
+  ]
+ },
+ {
+  "id": "cap38-pool-trustline-issuer-order-d5ccad0a",
+  "cap": 38,
+  "protocol_version": 30,
+  "source": {
+   "network": "testnet",
+   "tx": "a1787e27d87080a370e481e8cd52a8dbab716322f3f0a8c4a284056e51272e19",
+   "ledger": 5704246,
+   "time": "2026-11-13T04:41:14Z"
+  },
+  "synthetic": false,
+  "xdr_type": "TransactionEnvelope",
+  "xdr": "AAAAAgAAAAAg3yO9zakssSXquKWgt80/3Y5fbqRlPI8yiR7OP23lpgAAB9AAVwozAAAAAgAAAAEAAAAAAAAAAAAAAABq9pVaAAAAAAAAAAIAAAAAAAAABgAAAAMAAAAAAAAAAVBBSVIAAAAAoL3ZjDnfm2ZMD08c76ZyHE8T2ftW0SIUDdKhdywLZsYAAAABUEFJUgAAAAC6yt+NkVqoe35JD/p5o3RuaWkEH5UBRAqawa4vZwrMfQAAAB5//////////wAAAAAAAAAW1cytCgrLhTW5SDIPwY7i7diwLwCwGR8T0BNzi+sPn5wAAAAAO5rKAAAAAAB3NZQAAAAAAgAAAAUAAAADAAAABQAAAAAAAAABP23lpgAAAEBIQhJlv6F4OK+mCHj+W2D+C4qFulKKUyiFds3ZeGgd4ENsoVH410bBINyBINX2NcH/THNmb2SscViPkS2zK/wM",
+  "expected": {
+   "reserves": [
+    "PAIR:GCQL3WMMHHPZWZSMB5HRZ35GOIOE6E6Z7NLNCIQUBXJKC5ZMBNTMME3R",
+    "PAIR:GC5MVX4NSFNKQ636JEH7U6NDORXGS2IED6KQCRAKTLA24L3HBLGH2Z3I"
+   ],
+   "pool_id": "d5ccad0a0acb8535b948320fc18ee2edd8b02f00b0191f13d013738beb0f9f9c"
+  },
+  "sightings": [
+   "js-stellar-sdk#1766"
+  ]
+ },
+ {
+  "id": "cap38-pool-trustline-issuer-order-c2a73012",
+  "cap": 38,
+  "protocol_version": 29,
+  "source": {
+   "network": "testnet",
+   "tx": "0126748091930959a3aefac9296e1773b947f964a9b73f37ce856c4df32d346f",
+   "ledger": 5521432,
+   "time": "2026-11-02T14:46:40Z"
+  },
+  "synthetic": false,
+  "xdr_type": "TransactionEnvelope",
+  "xdr": "AAAAAgAAAAADeR2SwEvKvthWOdthGC/c1Bxym7fafJmtjj5EyvmvxAAAASwAVEAXAAAAAQAAAAAAAAAAAAAAAwAAAAAAAAAGAAAAAVVTRAAAAAAA4wX4hf/0IDWYv3p7spz23LBfnsxE8VpcVVfvZlwOAfd//////////wAAAAAAAAAGAAAAAVVTRAAAAAAA96TA5bLRFwmw77hliDpn58MyAH9oo7Kz9x0ESsvSz4V//////////wAAAAAAAAAGAAAAAwAAAAAAAAABVVNEAAAAAADjBfiF//QgNZi/enuynPbcsF+ezETxWlxVV+9mXA4B9wAAAAFVU0QAAAAAAPekwOWy0RcJsO+4ZYg6Z+fDMgB/aKOys/cdBErL0s+FAAAAHn//////////AAAAAAAAAAHK+a/EAAAAQMtA5QpAy6I3ILVmPZcRA3SJhGo4CiMT7K7dXQt7Qo1Prip/OedNocMY2QloSRle4hYvhJilIiOyoD85l3+WrQM=",
+  "expected": {
+   "reserves": [
+    "USD:GDRQL6EF772CANMYX55HXMU463OLAX46ZRCPCWS4KVL66ZS4BYA7OYDL",
+    "USD:GD32JQHFWLIROCNQ564GLCB2M7T4GMQAP5UKHMVT64OQISWL2LHYK2HO"
+   ],
+   "pool_id": "c2a730127d006897b021d6fcb279da68b4f65f9b6a408c74eb2cdd85ea862d5e"
+  },
+  "sightings": [
+   "js-stellar-sdk#1766"
+  ]
+ },
+ {
+  "id": "cap38-pool-trustline-issuer-order-aeacb9a4",
+  "cap": 38,
+  "protocol_version": 30,
+  "source": {
+   "network": "testnet",
+   "tx": "97b957be9a43d5206c61b4c32ee6a9b57ab9e9078a345ca10059278f1a4e27ea",
+   "ledger": 5802897,
+   "time": "2026-11-18T21:42:05Z"
+  },
+  "synthetic": false,
+  "xdr_type": "TransactionEnvelope",
+  "xdr": "AAAAAgAAAACAimCxKl71W5iSPsJll9ZpEtn9UKSnf7UaGFMUlaZmgQAAASwAWIuMAAAAAQAAAAEAAAAAAAAAAAAAAABq/hwhAAAAAAAAAAMAAAAAAAAABgAAAAFMQ0sAAAAAAL3pWqiVpVTjAT7cHKtX5R0kUCrVMofaqK4d5ZREzNw0f/////////8AAAAAAAAABgAAAAFMQ0sAAAAAAIyQqG3R2SGOZKrTvxW8pDfz/hl/HYAeop8NSfZKkUByf/////////8AAAAAAAAABgAAAAMAAAAAAAAAAUxDSwAAAAAAjJCobdHZIY5kqtO/FbykN/P+GX8dgB6inw1J9kqRQHIAAAABTENLAAAAAAC96VqolaVU4wE+3ByrV+UdJFAq1TKH2qiuHeWURMzcNAAAAB5//////////wAAAAAAAAABlaZmgQAAAEDfvneQwE7MUU+1satQnwahQYTlgMBSiWL4CKQp1HIHUD+vADpmuhD0tV3lMXa/2OuKKwl2R28/zKwlLi9ibDIF",
+  "expected": {
+   "reserves": [
+    "LCK:GCGJBKDN2HMSDDTEVLJ36FN4UQ37H7QZP4OYAHVCT4GUT5SKSFAHFWKV",
+    "LCK:GC66SWVISWSVJYYBH3OBZK2X4UOSIUBK2UZIPWVIVYO6LFCEZTODJQV3"
+   ],
+   "pool_id": "aeacb9a44f1b57c5f62fa06ce8a50fe39315cdbb60183f4b62087a3223513e07"
+  },
+  "sightings": [
+   "js-stellar-sdk#1766"
+  ]
+ },
+ {
+  "id": "cap38-pool-trustline-issuer-order-ac856abb",
+  "cap": 38,
+  "protocol_version": 30,
+  "source": {
+   "network": "testnet",
+   "tx": "248b5190caf8f588c42d214b4a6776ac6d8fdd705ed6417245ddabc883c3105d",
+   "ledger": 5709748,
+   "time": "2026-11-13T12:19:44Z"
+  },
+  "synthetic": false,
+  "xdr_type": "TransactionEnvelope",
+  "xdr": "AAAAAgAAAACK8KwjhAMYI60ehQgfSr3vR2qNgd9M6tq2npNTc8Qw5gAAAlgAVx+zAAAAAQAAAAEAAAAAAAAAAAAAAABq9wGKAAAAAAAAAAYAAAAAAAAAAAAAAACTRsgjawgeDXGRRgyjDUh4c8scZvywpkfiVPL2DS632QAAAAABMS0AAAAAAAAAAAAAAAAAvbgPcW/WqSb6jENsLqQKN20glUKZuFPZqswMBvJU4AQAAAAAATEtAAAAAAAAAAAAAAAAACCwsi/ZgRIL1AmHz+pHw0avFQUB4vtRe8xiBSB8OhLzAAAAAAX14QAAAAABAAAAACCwsi/ZgRIL1AmHz+pHw0avFQUB4vtRe8xiBSB8OhLzAAAABgAAAAFMUE8AAAAAAJNGyCNrCB4NcZFGDKMNSHhzyxxm/LCmR+JU8vYNLrfZf/////////8AAAABAAAAACCwsi/ZgRIL1AmHz+pHw0avFQUB4vtRe8xiBSB8OhLzAAAABgAAAAFMUE8AAAAAAL24D3Fv1qkm+oxDbC6kCjdtIJVCmbhT2arMDAbyVOAEf/////////8AAAABAAAAACCwsi/ZgRIL1AmHz+pHw0avFQUB4vtRe8xiBSB8OhLzAAAABgAAAAMAAAAAAAAAAUxQTwAAAAAAk0bII2sIHg1xkUYMow1IeHPLHGb8sKZH4lTy9g0ut9kAAAABTFBPAAAAAAC9uA9xb9apJvqMQ2wupAo3bSCVQpm4U9mqzAwG8lTgBAAAAB5//////////wAAAAAAAAACc8Qw5gAAAEBJmaDYZg16/smEjp4AJxGJ4VWcQqTrWSJ23JvFNNg97ZgtieassVoN7i0FBDVDhd+XbcaSg00eVWzCYbn2JY8HfDoS8wAAAEBA+J+e/SabHzBIGk8SPGv77wKP/w24pInOjMBCXIRvUhDmtC62ww/ZcOOO+DRLTtj77b4vlzBKcY7m2XQ+sSUF",
+  "expected": {
+   "reserves": [
+    "LPO:GCJUNSBDNMEB4DLRSFDAZIYNJB4HHSY4M36LBJSH4JKPF5QNF235TQUV",
+    "LPO:GC63QD3RN7LKSJX2RRBWYLVEBI3W2IEVIKM3QU6ZVLGAYBXSKTQAIO7H"
+   ],
+   "pool_id": "ac856abbb959399d717722d4ddcd80fc3abdd000d98e461a0bd7c72ea8c3b9db"
+  },
+  "sightings": [
+   "js-stellar-sdk#1766"
+  ]
+ },
+ {
+  "id": "cap38-pool-trustline-issuer-order-89ed651b",
+  "cap": 38,
+  "protocol_version": 30,
+  "source": {
+   "network": "testnet",
+   "tx": "fffc14775612a92de9d5ef3a9a072d513ccb2223dc0a989257c539128e5d9b2f",
+   "ledger": 5718642,
+   "time": "2026-11-14T00:40:54Z"
+  },
+  "synthetic": false,
+  "xdr_type": "TransactionEnvelope",
+  "xdr": "AAAAAgAAAADFp7jlmVeJ0KWvsEv8528oL48WvD8fNVYGXrE/HNBVZgAAB9AAV0JsAAAAAwAAAAEAAAAAAAAAAAAAAABq966KAAAAAAAAAAIAAAAAAAAABgAAAAMAAAAAAAAAAUtJVAAAAAAArhGpEYkypd+thz0XPVQRFjvOPDo/LpjOZelRcCsMfikAAAABS0lUAAAAAAC4Ozo4l8UUyRc8SEJRywD5OQ+cPuyA9R//uoUAgL7xgwAAAB5//////////wAAAAAAAAAWie1lG3m/XCasIlgs8efEhjAHD7YoI6mXid1DJB86D30AAAAAO5rKAAAAAAA7msoAAAAAAQAAAAIAAAACAAAAAQAAAAAAAAABHNBVZgAAAEDJSYi5W15Okdtgr5VK0H0nZDc8wjoBCAszSyTGbaQh25xWWmnnmRSJy3rVKkX42OpPLP+OFFZIzi5bV9ruwPEA",
+  "expected": {
+   "reserves": [
+    "KIT:GCXBDKIRREZKLX5NQ46ROPKUCELDXTR4HI7S5GGOMXUVC4BLBR7CSBQN",
+    "KIT:GC4DWORYS7CRJSIXHREEEUOLAD4TSD44H3WIB5I7765IKAEAX3YYGA27"
+   ],
+   "pool_id": "89ed651b79bf5c26ac22582cf1e7c48630070fb62823a99789dd43241f3a0f7d"
+  },
+  "sightings": [
+   "js-stellar-sdk#1766"
+  ]
+ },
+ {
+  "id": "cap38-pool-trustline-issuer-order-7894fd79",
+  "cap": 38,
+  "protocol_version": 30,
+  "source": {
+   "network": "testnet",
+   "tx": "d5b9828639decaeaf9fd766aec64a3cb73ab4d25d3bbf46c59a483a7c625ffaf",
+   "ledger": 5718666,
+   "time": "2026-11-14T00:42:54Z"
+  },
+  "synthetic": false,
+  "xdr_type": "TransactionEnvelope",
+  "xdr": "AAAAAgAAAADIp/FpQllY52/TKmH7LMlf7x9lY+zZ03LwXT30FnklCwAAB9AAV0KEAAAAAwAAAAEAAAAAAAAAAAAAAABq968CAAAAAAAAAAIAAAAAAAAABgAAAAMAAAAAAAAAAUtJVAAAAAAAcF3VvJ8uLZzDe9vKytjsKLnQkfcIkkCdPDMnIF1Q9JkAAAABS0lUAAAAAAB9vh7vSBvsKCi/skUlTac14le6DN6wEYupm03/CCrRmwAAAB5//////////wAAAAAAAAAWeJT9eXS6du7YwfZACssAft/r699xGT+JxRn7zc08JkAAAAAAO5rKAAAAAAA7msoAAAAAAQAAAAIAAAACAAAAAQAAAAAAAAABFnklCwAAAEBkS19DuxgooY5SUgDf3MP7rCMB9yQjycArX0raQet2/EIIkzO9kkuxsIsWABDi2Y5GzN8x7wEqIPjGLLQWiNsE",
+  "expected": {
+   "reserves": [
+    "KIT:GBYF3VN4T4XC3HGDPPN4VSWY5QULTUER64EJEQE5HQZSOIC5KD2JSHAE",
+    "KIT:GB634HXPJAN6YKBIX6ZEKJKNU426EV52BTPLAEMLVGNU37YIFLIZXHGT"
+   ],
+   "pool_id": "7894fd7974ba76eed8c1f6400acb007edfebebdf71193f89c519fbcdcd3c2640"
+  },
+  "sightings": [
+   "js-stellar-sdk#1766"
+  ]
+ }
+]

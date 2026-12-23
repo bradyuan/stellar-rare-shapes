@@ -1,0 +1,39 @@
+v17.2.0 {"pass":0,"mishandled":12,"why":{"threw: Assets are not in lexicographic order":12}}
+{
+ "issuers": [
+  "GAAAOBYHA4DQOBYHA4DQOBYHA4DQOBYHA4DQOBYHA4DQOBYHA4DQPFTW",
+  "GA2AOBYHA4DQOBYHA4DQOBYHA4DQOBYHA4DQOBYHA4DQOBYHA4DQPQK6"
+ ],
+ "1766 compare(low key, high key), network says -1": 1,
+ "1766 pool asset in network order": "THROWS Assets are not in lexicographic order",
+ "1766 pool id in network order": "THROWS Assets are not in lexicographic order",
+ "1789 map xdr": "AAAAEQAAAAEAAAACAAAAAwAAAAEAAAADAAAACgAAAA8AAAABMQAAAAAAAAMAAAAU",
+ "1789 entries kept of 2": 1,
+ "1785 id \"0x10\": id() vs id in the M-address": "0x10 vs 16"
+}
+v17.2.1 {"pass":12,"mishandled":0,"why":{}}
+{
+ "issuers": [
+  "GAAAOBYHA4DQOBYHA4DQOBYHA4DQOBYHA4DQOBYHA4DQOBYHA4DQPFTW",
+  "GA2AOBYHA4DQOBYHA4DQOBYHA4DQOBYHA4DQOBYHA4DQOBYHA4DQPQK6"
+ ],
+ "1766 compare(low key, high key), network says -1": -1,
+ "1766 pool asset in network order": "accepted",
+ "1766 pool id in network order": "ba7605a423e38e75caec838f591c7577e1fd187ff18eddce33e55df62bb5cef2",
+ "1789 map xdr": "AAAAEQAAAAEAAAACAAAAAwAAAAEAAAADAAAACgAAAA8AAAABMQAAAAAAAAMAAAAU",
+ "1789 entries kept of 2": 1,
+ "1785 id \"0x10\": id() vs id in the M-address": "0x10 vs 16"
+}
+v17.5.0 {"pass":12,"mishandled":0,"why":{}}
+{
+ "issuers": [
+  "GAAAOBYHA4DQOBYHA4DQOBYHA4DQOBYHA4DQOBYHA4DQOBYHA4DQPFTW",
+  "GA2AOBYHA4DQOBYHA4DQOBYHA4DQOBYHA4DQOBYHA4DQOBYHA4DQPQK6"
+ ],
+ "1766 compare(low key, high key), network says -1": -1,
+ "1766 pool asset in network order": "accepted",
+ "1766 pool id in network order": "ba7605a423e38e75caec838f591c7577e1fd187ff18eddce33e55df62bb5cef2",
+ "1789 map xdr": "AAAAEQAAAAEAAAACAAAAAwAAAAEAAAADAAAACgAAAA8AAAABMQAAAAAAAAMAAAAU",
+ "1789 entries kept of 2": "THROWS scvMap has more than one key that converts to \"1\"; read the raw map entries instead",
+ "1785 id \"0x10\": id() vs id in the M-address": "THROWS id is not a valid uint64 string: 0x10"
+}
